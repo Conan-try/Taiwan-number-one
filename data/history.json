@@ -9497,7 +9497,7 @@
     },
     {
       "date": "2026-12-01",
-      "fetched_at": "2026-12-02T04:56:21.612860+00:00",
+      "fetched_at": "2026-12-02T06:45:57.942855+00:00",
       "weighted_index": {
         "date": "2026-12-01",
         "close": 41540.04,
@@ -9564,7 +9564,10 @@
         },
         "top10_specific_net": 13366.0
       },
-      "pc_ratio": null,
+      "pc_ratio": {
+        "date": "2026-12-01",
+        "pc_ratio": 72.42
+      },
       "txo_positions": {
         "date": "2026-12-01",
         "dealer": {
