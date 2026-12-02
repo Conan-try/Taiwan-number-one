@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "fetched_at": "2026-12-02T11:58:21.242351+00:00",
+  "fetched_at": "2026-12-02T18:01:58.144912+00:00",
   "weighted_index": {
     "date": "2026-12-02",
     "close": 41252.01,
@@ -71,7 +71,26 @@
     "date": "2026-12-02",
     "pc_ratio": 57.11
   },
-  "txo_positions": null,
-  "margin_maintenance": null,
+  "txo_positions": {
+    "date": "2026-12-02",
+    "dealer": {
+      "call_oi_net": 6231.0,
+      "call_amt_net": 611159.0,
+      "put_oi_net": -3506.0,
+      "put_amt_net": 123671.0
+    },
+    "foreign": {
+      "call_oi_net": 12789.0,
+      "call_amt_net": 934500.0,
+      "put_oi_net": 1400.0,
+      "put_amt_net": 55915.0
+    }
+  },
+  "margin_maintenance": {
+    "date": "2026-12-02",
+    "ratio": 156.19,
+    "financing_balance_billion": 4341.8,
+    "stock_count": 1065
+  },
   "wantgoo_margin": null
 }
