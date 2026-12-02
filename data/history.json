@@ -9497,7 +9497,7 @@
     },
     {
       "date": "2026-12-01",
-      "fetched_at": "2026-12-02T06:45:57.942855+00:00",
+      "fetched_at": "2026-12-02T08:31:58.527842+00:00",
       "weighted_index": {
         "date": "2026-12-01",
         "close": 41540.04,
@@ -9589,6 +9589,33 @@
         "financing_balance_billion": 4340.5,
         "stock_count": 1063
       },
+      "wantgoo_margin": null
+    },
+    {
+      "date": "2026-12-02",
+      "fetched_at": "2026-12-02T08:31:58.527842+00:00",
+      "weighted_index": {
+        "date": "2026-12-02",
+        "close": 41252.01,
+        "change": -288.03,
+        "change_pct": -0.69,
+        "turnover_billion": 10198.75
+      },
+      "tx_futures": null,
+      "basis": null,
+      "institutional_spot": {
+        "date": "2026-12-02",
+        "foreign": -2.67,
+        "trust": 49.01,
+        "dealer": -56.95,
+        "total": -10.61
+      },
+      "institutional_futures_tx": null,
+      "institutional_futures_mtx": null,
+      "large_trader_futures": null,
+      "pc_ratio": null,
+      "txo_positions": null,
+      "margin_maintenance": null,
       "wantgoo_margin": null
     }
   ]
