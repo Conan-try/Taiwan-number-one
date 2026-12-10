@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "fetched_at": "2026-12-10T01:59:37.629110+00:00",
+  "fetched_at": "2026-12-10T04:29:48.285570+00:00",
   "weighted_index": {
     "date": "2026-12-09",
     "close": 38633.29,
@@ -22,11 +22,67 @@
     "dealer": -17.56,
     "total": -353.38
   },
-  "institutional_futures_tx": null,
-  "institutional_futures_mtx": null,
-  "large_trader_futures": null,
+  "institutional_futures_tx": {
+    "date": "2026-12-09",
+    "dealer_oi_net": -1693.0,
+    "dealer_oi_chg": null,
+    "trust_oi_net": 96888.0,
+    "trust_oi_chg": null,
+    "foreign_oi_net": -97463.0,
+    "foreign_oi_chg": null
+  },
+  "institutional_futures_mtx": {
+    "date": "2026-12-09",
+    "dealer_oi_net": 782.0,
+    "dealer_oi_chg": null,
+    "trust_oi_net": -46.0,
+    "trust_oi_chg": null,
+    "foreign_oi_net": 4884.0,
+    "foreign_oi_chg": null
+  },
+  "large_trader_futures": {
+    "date": "2026-12-09",
+    "rows_found": 6,
+    "near_month": {
+      "top5_buy": 91135.0,
+      "top5_sell": 56855.0,
+      "top5_net": 34280.0,
+      "top10_buy": 99988.0,
+      "top10_sell": 84218.0,
+      "top10_net": 15770.0,
+      "top10_specific_buy": 99988.0,
+      "top10_specific_sell": 84218.0,
+      "top10_specific_net": 15770.0
+    },
+    "all_months": {
+      "top5_buy": 93256.0,
+      "top5_sell": 60598.0,
+      "top5_net": 32658.0,
+      "top10_buy": 104698.0,
+      "top10_sell": 88796.0,
+      "top10_net": 15902.0,
+      "top10_specific_buy": 102738.0,
+      "top10_specific_sell": 88796.0,
+      "top10_specific_net": 13942.0
+    },
+    "top10_specific_net": 13942.0
+  },
   "pc_ratio": null,
-  "txo_positions": null,
+  "txo_positions": {
+    "date": "2026-12-09",
+    "dealer": {
+      "call_oi_net": 15102.0,
+      "call_amt_net": 532247.0,
+      "put_oi_net": -3621.0,
+      "put_amt_net": 172589.0
+    },
+    "foreign": {
+      "call_oi_net": 13591.0,
+      "call_amt_net": 608432.0,
+      "put_oi_net": 1437.0,
+      "put_amt_net": 14890.0
+    }
+  },
   "margin_maintenance": {
     "date": "2026-12-09",
     "ratio": 147.59,

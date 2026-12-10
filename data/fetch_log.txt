@@ -8,76 +8,23 @@
   BFI82U列: ['外資自營商', '0', '0', '0']
   BFI82U列: ['合計', '257,858,819,049', '293,195,730,686', '-35,336,911,637']
   三大法人現貨 2026-12-09: 外資-357.31 投信21.49 自營-17.56
-三大法人期貨 欄位: ["<HTML  xmlns='http://www.w3.org/1999/xhtml' lang='zh-TW'><head><meta http-equiv='Content-Type' content='text/html; charset=big5' /></head>"]
-  [臺股期貨] role=None, oi_net=None
-[ERROR] 三大法人期貨-臺股期貨: 找不到必要欄位，現有: ["<HTML  xmlns='http://www.w3.org/1999/xhtml' lang='zh-TW'><head><meta http-equiv='Content-Type' content='text/html; charset=big5' /></head>"]
-Traceback (most recent call last):
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
-    return fn()
-           ^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 376, in get_institutional_futures_tx
-    return get_institutional_futures_for(_load_inst_fut_df(), "臺股期貨")
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 358, in get_institutional_futures_for
-    raise ValueError(f"找不到必要欄位，現有: {list(df.columns)}")
-ValueError: 找不到必要欄位，現有: ["<HTML  xmlns='http://www.w3.org/1999/xhtml' lang='zh-TW'><head><meta http-equiv='Content-Type' content='text/html; charset=big5' /></head>"]
-
-三大法人期貨 欄位: ["<HTML  xmlns='http://www.w3.org/1999/xhtml' lang='zh-TW'><head><meta http-equiv='Content-Type' content='text/html; charset=big5' /></head>"]
-  [小型臺指期貨] role=None, oi_net=None
-[ERROR] 三大法人期貨-小型臺指期貨: 找不到必要欄位，現有: ["<HTML  xmlns='http://www.w3.org/1999/xhtml' lang='zh-TW'><head><meta http-equiv='Content-Type' content='text/html; charset=big5' /></head>"]
-Traceback (most recent call last):
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
-    return fn()
-           ^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 379, in get_institutional_futures_mtx
-    return get_institutional_futures_for(_load_inst_fut_df(), "小型臺指期貨")
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 358, in get_institutional_futures_for
-    raise ValueError(f"找不到必要欄位，現有: {list(df.columns)}")
-ValueError: 找不到必要欄位，現有: ["<HTML  xmlns='http://www.w3.org/1999/xhtml' lang='zh-TW'><head><meta http-equiv='Content-Type' content='text/html; charset=big5' /></head>"]
-
-[ERROR] 大額交易人期貨: 520 Server Error: <none> for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=OpenInterestOfLargeTradersFutures
-Traceback (most recent call last):
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
-    return fn()
-           ^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 382, in get_large_trader_futures
-    df = fetch_taifex_csv("OpenInterestOfLargeTradersFutures")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 299, in fetch_taifex_csv
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 520 Server Error: <none> for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=OpenInterestOfLargeTradersFutures
-
-[ERROR] P/C Ratio (TAIFEX): 520 Server Error: <none> for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=PutCallRatio
-Traceback (most recent call last):
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
-    return fn()
-           ^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 538, in get_pc_ratio
-    df = fetch_taifex_csv("PutCallRatio")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 299, in fetch_taifex_csv
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 520 Server Error: <none> for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=PutCallRatio
-
-[ERROR] 選擇權留倉 (TAIFEX): 520 Server Error: <none> for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate
-Traceback (most recent call last):
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
-    return fn()
-           ^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 495, in get_txo_positions
-    df = fetch_taifex_csv("MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 299, in fetch_taifex_csv
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 520 Server Error: <none> for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate
-
+三大法人期貨 欄位: ['日期', '商品名稱', '身份別', '多方交易口數', '多方交易契約金額(千元)', '空方交易口數', '空方交易契約金額(千元)', '多空交易口數淨額', '多空交易契約金額淨額(千元)', '多方未平倉口數', '多方未平倉契約金額(千元)', '空方未平倉口數', '空方未平倉契約金額(千元)', '多空未平倉口數淨額', '多空未平倉契約金額淨額(千元)']
+  [臺股期貨] role=身份別, oi_net=多空未平倉口數淨額
+三大法人期貨 欄位: ['日期', '商品名稱', '身份別', '多方交易口數', '多方交易契約金額(千元)', '空方交易口數', '空方交易契約金額(千元)', '多空交易口數淨額', '多空交易契約金額淨額(千元)', '多方未平倉口數', '多方未平倉契約金額(千元)', '空方未平倉口數', '空方未平倉契約金額(千元)', '多空未平倉口數淨額', '多空未平倉契約金額淨額(千元)']
+  [小型臺指期貨] role=身份別, oi_net=多空未平倉口數淨額
+大額交易人期貨 欄位: ['日期', '契約', '商品名稱(契約名稱)', '到期月份(週別)', '交易人類別', '前五大交易人買方數量', '前五大交易人賣方數量', '前十大交易人買方數量', '前十大交易人賣方數量', '全市場未沖銷部位數']
+  b5=前五大交易人買方數量, s5=前五大交易人賣方數量, b10=前十大交易人買方數量, s10=前十大交易人賣方數量
+  month=到期月份(週別), cat=交易人類別
+  到期月份值: [202612, 666666, 666666, 202612, 999912, 999912]
+  交易人類別值: [0, 0, 1, 1, 0, 1]
+  一般交易人列數=3, 特定法人列數=3
+  一般月份值: [202612, 666666, 999912]
+PutCallRatio 欄位: ['日期', '賣權成交量', '買權成交量', '買賣權成交量比率%', '賣權未平倉量', '買權未平倉量', '買賣權未平倉量比率%']
+  date=日期, pc=買賣權未平倉量比率%
+  P/C 取用日期: 2026-12-09, 值: 52.61
+選擇權買賣權分計 欄位: ['日期', '商品名稱', '買賣權別', '身份別', '買方交易口數', '買方交易契約金額(千元)', '賣方交易口數', '賣方交易契約金額(千元)', '交易口數買賣淨額', '交易契約金額買賣淨額(千元)', '買方未平倉口數', '買方未平倉契約金額(千元)', '賣方未平倉口數', '賣方未平倉契約金額(千元)', '未平倉口數買賣淨額', '未平倉契約金額買賣淨額(千元)']
+  cp=買賣權別, role=身份別, oi_net=未平倉口數買賣淨額, amt_net=未平倉契約金額買賣淨額(千元)
+  臺指選擇權列數: 6, 買賣權值: ['CALL', 'PUT']
   MI_MARGN 20261210 stat=很抱歉，沒有符合條件的資料
   MI_MARGN 表[115年12月09日 信用交易統計] 列數=3, fields=['項目', '買進', '賣出', '現金(券)償還', '前日餘額', '今日餘額']
   融資金額列: ['融資金額(仟元)', '9,982,564', '9,522,518', '354,552', '429,094,813', '429,200,307'] -> 今日餘額 429,200,307
@@ -85,5 +32,5 @@ requests.exceptions.HTTPError: 520 Server Error: <none> for url: https://www.tai
   個股表首列範例: ['00400A', '主動國泰動能高息', '199', '53', '0', '13,709', '13,855', '634,160'], bal_idx=6
   融資維持率 2026-12-09: 147.59%（1062檔，融資餘額 4292.0 億）
 [WARN] 玩股網請求失敗: 403 Client Error: Forbidden for url: https://www.wantgoo.com/stock/margin-trading/exclude-etf/taiex
-目前台灣時間 09:59 為盤中時段，本次不寫入加權指數與 P/C Ratio
+目前台灣時間 12:29 為盤中時段，本次不寫入加權指數與 P/C Ratio
 record_date（以TAIFEX為主）: 2026-12-09
