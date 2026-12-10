@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "fetched_at": "2026-12-10T01:20:21.889103+00:00",
+  "fetched_at": "2026-12-10T01:59:37.629110+00:00",
   "weighted_index": {
     "date": "2026-12-09",
     "close": 38633.29,
@@ -8,8 +8,13 @@
     "change_pct": -0.88,
     "turnover_billion": 5667.31
   },
-  "tx_futures": null,
-  "basis": null,
+  "tx_futures": {
+    "date": "2026-12-09",
+    "price": 38633.0,
+    "change": -410.0,
+    "change_pct": -1.05
+  },
+  "basis": -0.29,
   "institutional_spot": {
     "date": "2026-12-09",
     "foreign": -357.31,
