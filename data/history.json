@@ -10262,7 +10262,7 @@
     },
     {
       "date": "2026-12-11",
-      "fetched_at": "2026-12-11T11:57:02.380141+00:00",
+      "fetched_at": "2026-12-12T00:47:11.877537+00:00",
       "weighted_index": {
         "date": "2026-12-11",
         "close": 36814.39,
@@ -10280,9 +10280,9 @@
       "institutional_spot": {
         "date": "2026-12-11",
         "foreign": -501.88,
-        "trust": -97.52,
+        "trust": -97.16,
         "dealer": -108.5,
-        "total": -707.9
+        "total": -707.54
       },
       "institutional_futures_tx": {
         "date": "2026-12-11",
@@ -10348,7 +10348,12 @@
           "put_amt_net": 30765.0
         }
       },
-      "margin_maintenance": null,
+      "margin_maintenance": {
+        "date": "2026-12-11",
+        "ratio": 139.68,
+        "financing_balance_billion": 4238.2,
+        "stock_count": 1064
+      },
       "wantgoo_margin": null
     }
   ]
