@@ -10358,7 +10358,7 @@
     },
     {
       "date": "2026-12-14",
-      "fetched_at": "2026-12-15T09:10:48.370019+00:00",
+      "fetched_at": "2026-12-15T10:58:06.960459+00:00",
       "weighted_index": {
         "date": "2026-12-14",
         "close": 37028.17,
@@ -10454,13 +10454,13 @@
     },
     {
       "date": "2026-12-15",
-      "fetched_at": "2026-12-15T09:10:48.370019+00:00",
+      "fetched_at": "2026-12-15T10:58:06.960459+00:00",
       "weighted_index": {
         "date": "2026-12-15",
         "close": 36102.06,
         "change": -926.11,
         "change_pct": -2.5,
-        "turnover_billion": 6225.53
+        "turnover_billion": 6280.26
       },
       "tx_futures": null,
       "basis": null,
