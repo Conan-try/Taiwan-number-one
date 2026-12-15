@@ -10358,15 +10358,21 @@
     },
     {
       "date": "2026-12-14",
-      "fetched_at": "2026-12-15T04:00:55.985286+00:00",
-      "weighted_index": null,
+      "fetched_at": "2026-12-15T06:28:07.340405+00:00",
+      "weighted_index": {
+        "date": "2026-12-14",
+        "close": 37028.17,
+        "change": 213.78,
+        "change_pct": 0.58,
+        "turnover_billion": 6390.77
+      },
       "tx_futures": {
         "date": "2026-12-14",
         "price": 37066.0,
         "change": 544.0,
         "change_pct": 1.49
       },
-      "basis": null,
+      "basis": 37.83,
       "institutional_spot": {
         "date": "2026-12-14",
         "foreign": 249.07,
@@ -10419,7 +10425,10 @@
         },
         "top10_specific_net": 14674.0
       },
-      "pc_ratio": null,
+      "pc_ratio": {
+        "date": "2026-12-14",
+        "pc_ratio": 60.67
+      },
       "txo_positions": {
         "date": "2026-12-14",
         "dealer": {
