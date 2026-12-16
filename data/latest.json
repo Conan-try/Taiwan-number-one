@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-15",
-  "fetched_at": "2026-12-16T10:07:17.383459+00:00",
+  "date": "2026-12-16",
+  "fetched_at": "2026-12-16T18:20:29.434437+00:00",
   "weighted_index": {
-    "date": "2026-12-15",
-    "close": 36102.06,
-    "change": -926.11,
-    "change_pct": -2.5,
-    "turnover_billion": 6280.26
+    "date": "2026-12-16",
+    "close": 36866.52,
+    "change": 764.46,
+    "change_pct": 2.12,
+    "turnover_billion": 8955.45
   },
   "tx_futures": {
-    "date": "2026-12-15",
-    "price": 35967.0,
-    "change": -1137.0,
-    "change_pct": -3.06
+    "date": "2026-12-16",
+    "price": 36826.0,
+    "change": 842.0,
+    "change_pct": 2.34
   },
-  "basis": -135.06,
+  "basis": -40.52,
   "institutional_spot": {
-    "date": "2026-12-15",
-    "foreign": -89.77,
-    "trust": -198.7,
-    "dealer": 5.33,
-    "total": -283.14
+    "date": "2026-12-16",
+    "foreign": 0.56,
+    "trust": 11.82,
+    "dealer": 33.75,
+    "total": 46.13
   },
   "institutional_futures_tx": {
-    "date": "2026-12-15",
-    "dealer_oi_net": 375.0,
+    "date": "2026-12-16",
+    "dealer_oi_net": 120.0,
     "dealer_oi_chg": null,
-    "trust_oi_net": 92265.0,
+    "trust_oi_net": 94826.0,
     "trust_oi_chg": null,
-    "foreign_oi_net": -93429.0,
+    "foreign_oi_net": -99571.0,
     "foreign_oi_chg": null
   },
   "institutional_futures_mtx": {
-    "date": "2026-12-15",
-    "dealer_oi_net": 414.0,
+    "date": "2026-12-16",
+    "dealer_oi_net": -4248.0,
     "dealer_oi_chg": null,
-    "trust_oi_net": -64.0,
+    "trust_oi_net": -57.0,
     "trust_oi_chg": null,
-    "foreign_oi_net": 774.0,
+    "foreign_oi_net": 141.0,
     "foreign_oi_chg": null
   },
   "large_trader_futures": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "rows_found": 6,
     "near_month": {
-      "top5_buy": 6343.0,
-      "top5_sell": 9058.0,
-      "top5_net": -2715.0,
-      "top10_buy": 9645.0,
-      "top10_sell": 12830.0,
-      "top10_net": -3185.0,
-      "top10_specific_buy": 7956.0,
-      "top10_specific_sell": 9197.0,
-      "top10_specific_net": -1241.0
+      "top5_buy": 90015.0,
+      "top5_sell": 63246.0,
+      "top5_net": 26769.0,
+      "top10_buy": 101369.0,
+      "top10_sell": 88811.0,
+      "top10_net": 12558.0,
+      "top10_specific_buy": 96319.0,
+      "top10_specific_sell": 88811.0,
+      "top10_specific_net": 7508.0
     },
     "all_months": {
-      "top5_buy": 88215.0,
-      "top5_sell": 65951.0,
-      "top5_net": 22264.0,
-      "top10_buy": 100073.0,
-      "top10_sell": 91059.0,
-      "top10_net": 9014.0,
-      "top10_specific_buy": 96163.0,
-      "top10_specific_sell": 91059.0,
-      "top10_specific_net": 5104.0
+      "top5_buy": 90015.0,
+      "top5_sell": 63470.0,
+      "top5_net": 26545.0,
+      "top10_buy": 101369.0,
+      "top10_sell": 89035.0,
+      "top10_net": 12334.0,
+      "top10_specific_buy": 96319.0,
+      "top10_specific_sell": 89035.0,
+      "top10_specific_net": 7284.0
     },
-    "top10_specific_net": 5104.0
+    "top10_specific_net": 7284.0
   },
   "pc_ratio": {
-    "date": "2026-12-15",
-    "pc_ratio": 58.52
+    "date": "2026-12-16",
+    "pc_ratio": 33.66
   },
   "txo_positions": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "dealer": {
-      "call_oi_net": 3778.0,
-      "call_amt_net": 57730.0,
-      "put_oi_net": -8550.0,
-      "put_amt_net": 198547.0
+      "call_oi_net": 5958.0,
+      "call_amt_net": 285013.0,
+      "put_oi_net": -713.0,
+      "put_amt_net": 258306.0
     },
     "foreign": {
-      "call_oi_net": 18166.0,
-      "call_amt_net": 195320.0,
-      "put_oi_net": 119.0,
-      "put_amt_net": -98295.0
+      "call_oi_net": 13499.0,
+      "call_amt_net": 622149.0,
+      "put_oi_net": -1068.0,
+      "put_amt_net": -172407.0
     }
   },
   "margin_maintenance": {
-    "date": "2026-12-15",
-    "ratio": 135.84,
-    "financing_balance_billion": 4180.5,
-    "stock_count": 1059
+    "date": "2026-12-16",
+    "ratio": 141.43,
+    "financing_balance_billion": 4196.5,
+    "stock_count": 1065
   },
   "wantgoo_margin": null
 }
