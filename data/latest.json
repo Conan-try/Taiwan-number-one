@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-17",
-  "fetched_at": "2026-12-18T01:58:46.572019+00:00",
+  "date": "2026-12-18",
+  "fetched_at": "2026-12-18T14:21:04.190625+00:00",
   "weighted_index": {
-    "date": "2026-12-17",
-    "close": 38267.23,
-    "change": 1400.71,
-    "change_pct": 3.8,
-    "turnover_billion": 7648.65
+    "date": "2026-12-18",
+    "close": 38437.38,
+    "change": 170.15,
+    "change_pct": 0.44,
+    "turnover_billion": 10597.04
   },
   "tx_futures": {
-    "date": "2026-12-17",
-    "price": 38529.0,
-    "change": 1615.0,
-    "change_pct": 4.38
+    "date": "2026-12-18",
+    "price": 38757.0,
+    "change": 220.0,
+    "change_pct": 0.57
   },
-  "basis": 261.77,
+  "basis": 319.62,
   "institutional_spot": {
-    "date": "2026-12-17",
-    "foreign": -96.22,
-    "trust": 195.12,
-    "dealer": 56.94,
-    "total": 155.84
+    "date": "2026-12-18",
+    "foreign": 207.71,
+    "trust": -10.82,
+    "dealer": 17.81,
+    "total": 214.7
   },
   "institutional_futures_tx": {
-    "date": "2026-12-17",
-    "dealer_oi_net": -1155.0,
+    "date": "2026-12-18",
+    "dealer_oi_net": -2171.0,
     "dealer_oi_chg": null,
-    "trust_oi_net": 99776.0,
+    "trust_oi_net": 100549.0,
     "trust_oi_chg": null,
-    "foreign_oi_net": -101935.0,
+    "foreign_oi_net": -104631.0,
     "foreign_oi_chg": null
   },
   "institutional_futures_mtx": {
-    "date": "2026-12-17",
-    "dealer_oi_net": -5204.0,
+    "date": "2026-12-18",
+    "dealer_oi_net": -6479.0,
     "dealer_oi_chg": null,
-    "trust_oi_net": -36.0,
+    "trust_oi_net": -34.0,
     "trust_oi_chg": null,
-    "foreign_oi_net": 373.0,
+    "foreign_oi_net": 936.0,
     "foreign_oi_chg": null
   },
   "large_trader_futures": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "rows_found": 6,
     "near_month": {
-      "top5_buy": 94474.0,
-      "top5_sell": 63082.0,
-      "top5_net": 31392.0,
-      "top10_buy": 104488.0,
-      "top10_sell": 89358.0,
-      "top10_net": 15130.0,
-      "top10_specific_buy": 99318.0,
-      "top10_specific_sell": 86150.0,
-      "top10_specific_net": 13168.0
+      "top5_buy": 94374.0,
+      "top5_sell": 63268.0,
+      "top5_net": 31106.0,
+      "top10_buy": 105332.0,
+      "top10_sell": 89457.0,
+      "top10_net": 15875.0,
+      "top10_specific_buy": 99912.0,
+      "top10_specific_sell": 89457.0,
+      "top10_specific_net": 10455.0
     },
     "all_months": {
-      "top5_buy": 94474.0,
-      "top5_sell": 63318.0,
-      "top5_net": 31156.0,
-      "top10_buy": 104547.0,
-      "top10_sell": 89594.0,
-      "top10_net": 14953.0,
-      "top10_specific_buy": 99377.0,
-      "top10_specific_sell": 86386.0,
-      "top10_specific_net": 12991.0
+      "top5_buy": 94374.0,
+      "top5_sell": 63528.0,
+      "top5_net": 30846.0,
+      "top10_buy": 105392.0,
+      "top10_sell": 89732.0,
+      "top10_net": 15660.0,
+      "top10_specific_buy": 99971.0,
+      "top10_specific_sell": 89732.0,
+      "top10_specific_net": 10239.0
     },
-    "top10_specific_net": 12991.0
+    "top10_specific_net": 10239.0
   },
   "pc_ratio": {
-    "date": "2026-12-17",
-    "pc_ratio": 56.87
+    "date": "2026-12-18",
+    "pc_ratio": 38.01
   },
   "txo_positions": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "dealer": {
-      "call_oi_net": 9255.0,
-      "call_amt_net": 876508.0,
-      "put_oi_net": -4278.0,
-      "put_amt_net": 274635.0
+      "call_oi_net": 7894.0,
+      "call_amt_net": 671200.0,
+      "put_oi_net": -92.0,
+      "put_amt_net": 263264.0
     },
     "foreign": {
-      "call_oi_net": 15177.0,
-      "call_amt_net": 1470327.0,
-      "put_oi_net": -1389.0,
-      "put_amt_net": -86422.0
+      "call_oi_net": 16103.0,
+      "call_amt_net": 1115084.0,
+      "put_oi_net": -1993.0,
+      "put_amt_net": -76627.0
     }
   },
   "margin_maintenance": {
-    "date": "2026-12-17",
-    "ratio": 148.89,
-    "financing_balance_billion": 4245.3,
-    "stock_count": 1063
+    "date": "2026-12-18",
+    "ratio": 147.42,
+    "financing_balance_billion": 4219.6,
+    "stock_count": 1066
   },
   "wantgoo_margin": null
 }
