@@ -105,5 +105,4 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
   個股表首列範例: ['00400A', '主動國泰動能高息', '617', '139', '0', '13,041', '13,519', '623,035'], bal_idx=6
   融資維持率 2026-12-24: 143.27%（1060檔，融資餘額 4204.0 億）
 [WARN] 玩股網請求失敗: 403 Client Error: Forbidden for url: https://www.wantgoo.com/stock/margin-trading/exclude-etf/taiex
-目前台灣時間 10:55 為盤中時段，本次不寫入加權指數與 P/C Ratio
 record_date（以TAIFEX為主）: 2026-12-25
