@@ -1,13 +1,23 @@
-  FMTQIK 20261229 該月資料中尚無 2026-12-29 這一天（未更新），往前一天
-  加權指數 2026-12-28: 37870.34 (-169.68), 成交 5467.16 億
+  FMTQIK 20261229 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
+  FMTQIK 20261228 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
+  FMTQIK 20261227 該月資料中尚無 2026-12-27 這一天（未更新），往前一天
+  FMTQIK 20261226 該月資料中尚無 2026-12-26 這一天（未更新），往前一天
+  FMTQIK 20261225 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
+[ERROR] 加權指數 (TWSE FMTQIK): 往前5天皆無 FMTQIK 資料
+Traceback (most recent call last):
+  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
+    return fn()
+           ^^^^
+  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 123, in get_weighted_index
+    raise ValueError("往前5天皆無 FMTQIK 資料")
+ValueError: 往前5天皆無 FMTQIK 資料
+
   BFI82U 20261229 stat=很抱歉，沒有符合條件的資料!（可能為假日或尚未更新）
-  BFI82U列: ['自營商(自行買賣)', '3,363,083,280', '3,710,074,827', '-346,991,547']
-  BFI82U列: ['自營商(避險)', '2,114,690,221', '2,395,280,333', '-280,590,112']
-  BFI82U列: ['投信', '36,280,516,600', '33,936,378,746', '2,344,137,854']
-  BFI82U列: ['外資及陸資(不含外資自營商)', '211,731,384,630', '210,025,233,442', '1,706,151,188']
-  BFI82U列: ['外資自營商', '0', '0', '0']
-  BFI82U列: ['合計', '253,489,674,731', '250,066,967,348', '3,422,707,383']
-  三大法人現貨 2026-12-28: 外資17.06 投信23.44 自營-6.28
+  BFI82U 20261228 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
+  BFI82U 20261227 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
+  BFI82U 20261226 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
+  BFI82U 20261225 stat=很抱歉，沒有符合條件的資料!（可能為假日或尚未更新）
+[WARN] 往前5天皆無 BFI82U 資料
 三大法人期貨 欄位: ['日期', '商品名稱', '身份別', '多方交易口數', '多方交易契約金額(千元)', '空方交易口數', '空方交易契約金額(千元)', '多空交易口數淨額', '多空交易契約金額淨額(千元)', '多方未平倉口數', '多方未平倉契約金額(千元)', '空方未平倉口數', '空方未平倉契約金額(千元)', '多空未平倉口數淨額', '多空未平倉契約金額淨額(千元)']
   [臺股期貨] role=身份別, oi_net=多空未平倉口數淨額
 三大法人期貨 欄位: ['日期', '商品名稱', '身份別', '多方交易口數', '多方交易契約金額(千元)', '空方交易口數', '空方交易契約金額(千元)', '多空交易口數淨額', '多空交易契約金額淨額(千元)', '多方未平倉口數', '多方未平倉契約金額(千元)', '空方未平倉口數', '空方未平倉契約金額(千元)', '多空未平倉口數淨額', '多空未平倉契約金額淨額(千元)']
@@ -26,10 +36,10 @@ PutCallRatio 欄位: ['日期', '賣權成交量', '買權成交量', '買賣權
   cp=買賣權別, role=身份別, oi_net=未平倉口數買賣淨額, amt_net=未平倉契約金額買賣淨額(千元)
   臺指選擇權列數: 6, 買賣權值: ['CALL', 'PUT']
   MI_MARGN 20261229 stat=很抱歉，沒有符合條件的資料
-  MI_MARGN 表[115年12月28日 信用交易統計] 列數=3, fields=['項目', '買進', '賣出', '現金(券)償還', '前日餘額', '今日餘額']
-  融資金額列: ['融資金額(仟元)', '9,370,751', '11,752,532', '279,871', '420,395,390', '417,733,738'] -> 今日餘額 417,733,738
-  MI_MARGN 表[115年12月28日 融資融券彙總 (全部)] 列數=1321, fields=['代號', '名稱', '買進', '賣出', '現金償還', '前日餘額', '今日餘額', '次一營業日限額']
-  個股表首列範例: ['00400A', '主動國泰動能高息', '22', '660', '10', '13,519', '12,871', '621,285'], bal_idx=6
-  融資維持率 2026-12-28: 141.68%（1054檔，融資餘額 4177.3 億）
+  MI_MARGN 20261228 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
+  MI_MARGN 20261227 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
+  MI_MARGN 20261226 stat=很抱歉，沒有符合條件的資料
+  MI_MARGN 20261225 stat=很抱歉，沒有符合條件的資料
+[WARN] 往前5天皆無融資維持率資料
 [WARN] 玩股網請求失敗: 403 Client Error: Forbidden for url: https://www.wantgoo.com/stock/margin-trading/exclude-etf/taiex
 record_date（以TAIFEX為主）: 2026-12-28
