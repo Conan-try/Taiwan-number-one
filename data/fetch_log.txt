@@ -1,8 +1,8 @@
-  FMTQIK 20261229 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
+  FMTQIK 20261229 該月資料中尚無 2026-12-29 這一天（未更新），往前一天
   FMTQIK 20261228 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
   FMTQIK 20261227 該月資料中尚無 2026-12-27 這一天（未更新），往前一天
   FMTQIK 20261226 該月資料中尚無 2026-12-26 這一天（未更新），往前一天
-  FMTQIK 20261225 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
+  FMTQIK 20261225 該月資料中尚無 2026-12-25 這一天（未更新），往前一天
 [ERROR] 加權指數 (TWSE FMTQIK): 往前5天皆無 FMTQIK 資料
 Traceback (most recent call last):
   File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
@@ -13,11 +13,13 @@ Traceback (most recent call last):
 ValueError: 往前5天皆無 FMTQIK 資料
 
   BFI82U 20261229 stat=很抱歉，沒有符合條件的資料!（可能為假日或尚未更新）
-  BFI82U 20261228 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
-  BFI82U 20261227 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
-  BFI82U 20261226 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
-  BFI82U 20261225 stat=很抱歉，沒有符合條件的資料!（可能為假日或尚未更新）
-[WARN] 往前5天皆無 BFI82U 資料
+  BFI82U列: ['自營商(自行買賣)', '3,363,083,280', '3,710,074,827', '-346,991,547']
+  BFI82U列: ['自營商(避險)', '2,114,690,221', '2,395,280,333', '-280,590,112']
+  BFI82U列: ['投信', '36,280,516,600', '33,936,378,746', '2,344,137,854']
+  BFI82U列: ['外資及陸資(不含外資自營商)', '211,731,384,630', '210,025,233,442', '1,706,151,188']
+  BFI82U列: ['外資自營商', '0', '0', '0']
+  BFI82U列: ['合計', '253,489,674,731', '250,066,967,348', '3,422,707,383']
+  三大法人現貨 2026-12-28: 外資17.06 投信23.44 自營-6.28
 三大法人期貨 欄位: ['日期', '商品名稱', '身份別', '多方交易口數', '多方交易契約金額(千元)', '空方交易口數', '空方交易契約金額(千元)', '多空交易口數淨額', '多空交易契約金額淨額(千元)', '多方未平倉口數', '多方未平倉契約金額(千元)', '空方未平倉口數', '空方未平倉契約金額(千元)', '多空未平倉口數淨額', '多空未平倉契約金額淨額(千元)']
   [臺股期貨] role=身份別, oi_net=多空未平倉口數淨額
 三大法人期貨 欄位: ['日期', '商品名稱', '身份別', '多方交易口數', '多方交易契約金額(千元)', '空方交易口數', '空方交易契約金額(千元)', '多空交易口數淨額', '多空交易契約金額淨額(千元)', '多方未平倉口數', '多方未平倉契約金額(千元)', '空方未平倉口數', '空方未平倉契約金額(千元)', '多空未平倉口數淨額', '多空未平倉契約金額淨額(千元)']
@@ -35,11 +37,11 @@ PutCallRatio 欄位: ['日期', '賣權成交量', '買權成交量', '買賣權
 選擇權買賣權分計 欄位: ['日期', '商品名稱', '買賣權別', '身份別', '買方交易口數', '買方交易契約金額(千元)', '賣方交易口數', '賣方交易契約金額(千元)', '交易口數買賣淨額', '交易契約金額買賣淨額(千元)', '買方未平倉口數', '買方未平倉契約金額(千元)', '賣方未平倉口數', '賣方未平倉契約金額(千元)', '未平倉口數買賣淨額', '未平倉契約金額買賣淨額(千元)']
   cp=買賣權別, role=身份別, oi_net=未平倉口數買賣淨額, amt_net=未平倉契約金額買賣淨額(千元)
   臺指選擇權列數: 6, 買賣權值: ['CALL', 'PUT']
-  MI_MARGN 20261229 stat=很抱歉，沒有符合條件的資料
+  MI_MARGN 20261229 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
   MI_MARGN 20261228 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
   MI_MARGN 20261227 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
   MI_MARGN 20261226 stat=很抱歉，沒有符合條件的資料
-  MI_MARGN 20261225 stat=很抱歉，沒有符合條件的資料
+  MI_MARGN 20261225 請求失敗: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)
 [WARN] 往前5天皆無融資維持率資料
 [WARN] 玩股網請求失敗: 403 Client Error: Forbidden for url: https://www.wantgoo.com/stock/margin-trading/exclude-etf/taiex
 record_date（以TAIFEX為主）: 2026-12-28
