@@ -1,111 +1,35 @@
-  FMTQIK 20261226 該月資料中尚無 2026-12-26 這一天（未更新），往前一天
-  FMTQIK 20261225 該月資料中尚無 2026-12-25 這一天（未更新），往前一天
-  加權指數 2026-12-24: 38040.02 (+768.89), 成交 5882.95 億
-  BFI82U 20261226 stat=很抱歉，沒有符合條件的資料!（可能為假日或尚未更新）
-  BFI82U 20261225 stat=很抱歉，沒有符合條件的資料!（可能為假日或尚未更新）
-  BFI82U列: ['自營商(自行買賣)', '6,356,116,924', '4,905,605,588', '1,450,511,336']
-  BFI82U列: ['自營商(避險)', '2,520,992,788', '1,902,620,343', '618,372,445']
-  BFI82U列: ['投信', '45,657,146,287', '50,646,818,834', '-4,989,672,547']
-  BFI82U列: ['外資及陸資(不含外資自營商)', '231,380,197,372', '206,080,338,002', '25,299,859,370']
+  FMTQIK 20261229 該月資料中尚無 2026-12-29 這一天（未更新），往前一天
+  加權指數 2026-12-28: 37870.34 (-169.68), 成交 5467.16 億
+  BFI82U 20261229 stat=很抱歉，沒有符合條件的資料!（可能為假日或尚未更新）
+  BFI82U列: ['自營商(自行買賣)', '3,363,083,280', '3,710,074,827', '-346,991,547']
+  BFI82U列: ['自營商(避險)', '2,114,690,221', '2,395,280,333', '-280,590,112']
+  BFI82U列: ['投信', '36,280,516,600', '33,936,378,746', '2,344,137,854']
+  BFI82U列: ['外資及陸資(不含外資自營商)', '211,731,384,630', '210,025,233,442', '1,706,151,188']
   BFI82U列: ['外資自營商', '0', '0', '0']
-  BFI82U列: ['合計', '285,914,453,371', '263,535,382,767', '22,379,070,604']
-  三大法人現貨 2026-12-24: 外資253.0 投信-49.9 自營20.69
-[ERROR] 台指期 (TAIFEX): 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=DailyMarketReportFut
-Traceback (most recent call last):
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
-    return fn()
-           ^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 317, in get_tx_futures
-    df = fetch_taifex_csv("DailyMarketReportFut")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 299, in fetch_taifex_csv
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=DailyMarketReportFut
-
-[ERROR] 三大法人期貨-臺股期貨: 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate
-Traceback (most recent call last):
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
-    return fn()
-           ^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 376, in get_institutional_futures_tx
-    return get_institutional_futures_for(_load_inst_fut_df(), "臺股期貨")
-                                         ^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 346, in _load_inst_fut_df
-    df = fetch_taifex_csv("MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 299, in fetch_taifex_csv
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate
-
-[ERROR] 三大法人期貨-小型臺指期貨: 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate
-Traceback (most recent call last):
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
-    return fn()
-           ^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 379, in get_institutional_futures_mtx
-    return get_institutional_futures_for(_load_inst_fut_df(), "小型臺指期貨")
-                                         ^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 346, in _load_inst_fut_df
-    df = fetch_taifex_csv("MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 299, in fetch_taifex_csv
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate
-
-[ERROR] 大額交易人期貨: 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=OpenInterestOfLargeTradersFutures
-Traceback (most recent call last):
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
-    return fn()
-           ^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 382, in get_large_trader_futures
-    df = fetch_taifex_csv("OpenInterestOfLargeTradersFutures")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 299, in fetch_taifex_csv
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=OpenInterestOfLargeTradersFutures
-
-[ERROR] P/C Ratio (TAIFEX): 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=PutCallRatio
-Traceback (most recent call last):
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
-    return fn()
-           ^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 538, in get_pc_ratio
-    df = fetch_taifex_csv("PutCallRatio")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 299, in fetch_taifex_csv
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=PutCallRatio
-
-[ERROR] 選擇權留倉 (TAIFEX): 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate
-Traceback (most recent call last):
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 22, in safe
-    return fn()
-           ^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 495, in get_txo_positions
-    df = fetch_taifex_csv("MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Taiwan-number-one/Taiwan-number-one/scripts/fetch_data.py", line 299, in fetch_taifex_csv
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate
-
-  MI_MARGN 20261226 stat=很抱歉，沒有符合條件的資料
-  MI_MARGN 20261225 stat=很抱歉，沒有符合條件的資料
-  MI_MARGN 表[115年12月24日 信用交易統計] 列數=3, fields=['項目', '買進', '賣出', '現金(券)償還', '前日餘額', '今日餘額']
-  融資金額列: ['融資金額(仟元)', '12,013,890', '11,465,340', '383,262', '420,230,102', '420,395,390'] -> 今日餘額 420,395,390
-  MI_MARGN 表[115年12月24日 融資融券彙總 (全部)] 列數=1321, fields=['代號', '名稱', '買進', '賣出', '現金償還', '前日餘額', '今日餘額', '次一營業日限額']
-  個股表首列範例: ['00400A', '主動國泰動能高息', '617', '139', '0', '13,041', '13,519', '623,035'], bal_idx=6
-  融資維持率 2026-12-24: 143.27%（1060檔，融資餘額 4204.0 億）
+  BFI82U列: ['合計', '253,489,674,731', '250,066,967,348', '3,422,707,383']
+  三大法人現貨 2026-12-28: 外資17.06 投信23.44 自營-6.28
+三大法人期貨 欄位: ['日期', '商品名稱', '身份別', '多方交易口數', '多方交易契約金額(千元)', '空方交易口數', '空方交易契約金額(千元)', '多空交易口數淨額', '多空交易契約金額淨額(千元)', '多方未平倉口數', '多方未平倉契約金額(千元)', '空方未平倉口數', '空方未平倉契約金額(千元)', '多空未平倉口數淨額', '多空未平倉契約金額淨額(千元)']
+  [臺股期貨] role=身份別, oi_net=多空未平倉口數淨額
+三大法人期貨 欄位: ['日期', '商品名稱', '身份別', '多方交易口數', '多方交易契約金額(千元)', '空方交易口數', '空方交易契約金額(千元)', '多空交易口數淨額', '多空交易契約金額淨額(千元)', '多方未平倉口數', '多方未平倉契約金額(千元)', '空方未平倉口數', '空方未平倉契約金額(千元)', '多空未平倉口數淨額', '多空未平倉契約金額淨額(千元)']
+  [小型臺指期貨] role=身份別, oi_net=多空未平倉口數淨額
+大額交易人期貨 欄位: ['日期', '契約', '商品名稱(契約名稱)', '到期月份(週別)', '交易人類別', '前五大交易人買方數量', '前五大交易人賣方數量', '前十大交易人買方數量', '前十大交易人賣方數量', '全市場未沖銷部位數']
+  b5=前五大交易人買方數量, s5=前五大交易人賣方數量, b10=前十大交易人買方數量, s10=前十大交易人賣方數量
+  month=到期月份(週別), cat=交易人類別
+  到期月份值: [202701, 666666, 666666, 202701, 999912, 999912]
+  交易人類別值: [0, 0, 1, 1, 0, 1]
+  一般交易人列數=3, 特定法人列數=3
+  一般月份值: [202701, 666666, 999912]
+PutCallRatio 欄位: ['日期', '賣權成交量', '買權成交量', '買賣權成交量比率%', '賣權未平倉量', '買權未平倉量', '買賣權未平倉量比率%']
+  date=日期, pc=買賣權未平倉量比率%
+  P/C 取用日期: 2026-12-28, 值: 44.2
+選擇權買賣權分計 欄位: ['日期', '商品名稱', '買賣權別', '身份別', '買方交易口數', '買方交易契約金額(千元)', '賣方交易口數', '賣方交易契約金額(千元)', '交易口數買賣淨額', '交易契約金額買賣淨額(千元)', '買方未平倉口數', '買方未平倉契約金額(千元)', '賣方未平倉口數', '賣方未平倉契約金額(千元)', '未平倉口數買賣淨額', '未平倉契約金額買賣淨額(千元)']
+  cp=買賣權別, role=身份別, oi_net=未平倉口數買賣淨額, amt_net=未平倉契約金額買賣淨額(千元)
+  臺指選擇權列數: 6, 買賣權值: ['CALL', 'PUT']
+  MI_MARGN 20261229 stat=很抱歉，沒有符合條件的資料
+  MI_MARGN 表[115年12月28日 信用交易統計] 列數=3, fields=['項目', '買進', '賣出', '現金(券)償還', '前日餘額', '今日餘額']
+  融資金額列: ['融資金額(仟元)', '9,370,751', '11,752,532', '279,871', '420,395,390', '417,733,738'] -> 今日餘額 417,733,738
+  MI_MARGN 表[115年12月28日 融資融券彙總 (全部)] 列數=1321, fields=['代號', '名稱', '買進', '賣出', '現金償還', '前日餘額', '今日餘額', '次一營業日限額']
+  個股表首列範例: ['00400A', '主動國泰動能高息', '22', '660', '10', '13,519', '12,871', '621,285'], bal_idx=6
+  融資維持率 2026-12-28: 141.68%（1054檔，融資餘額 4177.3 億）
 [WARN] 玩股網請求失敗: 403 Client Error: Forbidden for url: https://www.wantgoo.com/stock/margin-trading/exclude-etf/taiex
-record_date（以TAIFEX為主）: 2026-12-26
+record_date（以TAIFEX為主）: 2026-12-28
