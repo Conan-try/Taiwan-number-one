@@ -32,4 +32,5 @@ PutCallRatio 欄位: ['日期', '賣權成交量', '買權成交量', '買賣權
   個股表首列範例: ['00400A', '主動國泰動能高息', '143', '260', '7', '12,871', '12,747', '619,660'], bal_idx=6
   融資維持率 2026-12-29: 147.61%（1059檔，融資餘額 4185.2 億）
 [WARN] 玩股網請求失敗: 403 Client Error: Forbidden for url: https://www.wantgoo.com/stock/margin-trading/exclude-etf/taiex
+目前台灣時間 11:17 為盤中時段，本次不寫入加權指數與 P/C Ratio
 record_date（以TAIFEX為主）: 2026-12-29
