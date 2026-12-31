@@ -11507,6 +11507,102 @@
         "stock_count": 1052
       },
       "wantgoo_margin": null
+    },
+    {
+      "date": "2026-12-31",
+      "fetched_at": "2026-12-31T15:42:05.648619+00:00",
+      "weighted_index": {
+        "date": "2026-12-31",
+        "close": 38835.27,
+        "change": -240.64,
+        "change_pct": -0.62,
+        "turnover_billion": 5500.6
+      },
+      "tx_futures": {
+        "date": "2026-12-31",
+        "price": 38870.0,
+        "change": -320.0,
+        "change_pct": -0.82
+      },
+      "basis": 34.73,
+      "institutional_spot": {
+        "date": "2026-12-31",
+        "foreign": -214.71,
+        "trust": -3.95,
+        "dealer": 19.31,
+        "total": -199.35
+      },
+      "institutional_futures_tx": {
+        "date": "2026-12-31",
+        "dealer_oi_net": -3574.0,
+        "dealer_oi_chg": null,
+        "trust_oi_net": 100317.0,
+        "trust_oi_chg": null,
+        "foreign_oi_net": -102910.0,
+        "foreign_oi_chg": null
+      },
+      "institutional_futures_mtx": {
+        "date": "2026-12-31",
+        "dealer_oi_net": -7509.0,
+        "dealer_oi_chg": null,
+        "trust_oi_net": -30.0,
+        "trust_oi_chg": null,
+        "foreign_oi_net": -78.0,
+        "foreign_oi_chg": null
+      },
+      "large_trader_futures": {
+        "date": "2026-12-31",
+        "rows_found": 6,
+        "near_month": {
+          "top5_buy": 93907.0,
+          "top5_sell": 64134.0,
+          "top5_net": 29773.0,
+          "top10_buy": 105058.0,
+          "top10_sell": 88498.0,
+          "top10_net": 16560.0,
+          "top10_specific_buy": 101656.0,
+          "top10_specific_sell": 88498.0,
+          "top10_specific_net": 13158.0
+        },
+        "all_months": {
+          "top5_buy": 93966.0,
+          "top5_sell": 64567.0,
+          "top5_net": 29399.0,
+          "top10_buy": 105176.0,
+          "top10_sell": 89333.0,
+          "top10_net": 15843.0,
+          "top10_specific_buy": 101715.0,
+          "top10_specific_sell": 89333.0,
+          "top10_specific_net": 12382.0
+        },
+        "top10_specific_net": 12382.0
+      },
+      "pc_ratio": {
+        "date": "2026-12-31",
+        "pc_ratio": 54.12
+      },
+      "txo_positions": {
+        "date": "2026-12-31",
+        "dealer": {
+          "call_oi_net": 6340.0,
+          "call_amt_net": 495974.0,
+          "put_oi_net": 294.0,
+          "put_amt_net": 126457.0
+        },
+        "foreign": {
+          "call_oi_net": 11709.0,
+          "call_amt_net": 635245.0,
+          "put_oi_net": 430.0,
+          "put_amt_net": 81351.0
+        }
+      },
+      "margin_maintenance": {
+        "date": "2026-12-31",
+        "ratio": 148.01,
+        "financing_balance_billion": 4218.8,
+        "stock_count": 1053
+      },
+      "wantgoo_margin": null
     }
   ]
 }
