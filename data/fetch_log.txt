@@ -1,5 +1,7 @@
+  FMTQIK 20270102 stat=很抱歉，沒有符合條件的資料!
   FMTQIK 20270101 stat=很抱歉，沒有符合條件的資料!
   加權指數 2026-12-31: 38835.27 (-240.64), 成交 5500.6 億
+  BFI82U 20270102 stat=很抱歉，沒有符合條件的資料!（可能為假日或尚未更新）
   BFI82U 20270101 stat=很抱歉，沒有符合條件的資料!（可能為假日或尚未更新）
   BFI82U列: ['自營商(自行買賣)', '4,458,256,025', '3,236,134,479', '1,222,121,546']
   BFI82U列: ['自營商(避險)', '2,482,059,295', '1,773,619,799', '708,439,496']
@@ -98,6 +100,7 @@ Traceback (most recent call last):
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate
 
+  MI_MARGN 20270102 stat=很抱歉，沒有符合條件的資料
   MI_MARGN 20270101 stat=很抱歉，沒有符合條件的資料
   MI_MARGN 表[115年12月31日 信用交易統計] 列數=3, fields=['項目', '買進', '賣出', '現金(券)償還', '前日餘額', '今日餘額']
   融資金額列: ['融資金額(仟元)', '12,460,370', '10,504,080', '344,170', '420,268,850', '421,880,970'] -> 今日餘額 421,880,970
@@ -105,5 +108,4 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
   個股表首列範例: ['00400A', '主動國泰動能高息', '24', '119', '1', '12,572', '12,476', '612,660'], bal_idx=6
   融資維持率 2026-12-31: 148.01%（1053檔，融資餘額 4218.8 億）
 [WARN] 玩股網請求失敗: 403 Client Error: Forbidden for url: https://www.wantgoo.com/stock/margin-trading/exclude-etf/taiex
-目前台灣時間 11:35 為盤中時段，本次不寫入加權指數與 P/C Ratio
-record_date（以TAIFEX為主）: 2027-01-01
+record_date（以TAIFEX為主）: 2027-01-02
